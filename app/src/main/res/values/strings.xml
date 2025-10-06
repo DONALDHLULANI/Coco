@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">WhatsApp Clone</string>
+    <string-array name="countries">
+        <item>South Africa</item>
+        <item>United States</item>
+        <item>India</item>
+        <item>United Kingdom</item>
+    </string-array>
+</resources>
